@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamburguesas La Perla San Javier | Pachuca, Hidalgo</title>
+<meta name="description" content="Consulta el menú de Hamburguesas La Perla San Javier en Pachuca. Elige hamburguesas, hot dogs y papas fritas y arma tu pedido por WhatsApp.">
+<meta name="theme-color" content="#181513">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Hamburguesas La Perla San Javier">
+<meta property="og:description" content="El antojo tiene nombre. Consulta el menú y arma tu pedido por WhatsApp en Pachuca.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" href="assets/logo-la-perla.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Hamburguesas La Perla San Javier","telephone":"+527717196312","priceRange":"$100–$200 MXN por persona","servesCuisine":["Hamburguesas","Comida rápida"],"address":{"@type":"PostalAddress","streetAddress":"Blvd. Valle de San Javier 600, Valle de San Javier","addressLocality":"Pachuca de Soto","addressRegion":"Hidalgo","postalCode":"42086","addressCountry":"MX"},"geo":{"@type":"GeoCoordinates","latitude":20.0943356,"longitude":-98.7522062},"sameAs":["https://www.instagram.com/hamburguesaslaperla/"],"hasMap":"https://www.google.com/maps?cid=18256362128054533503"}
+</script>
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Ir al contenido</a>
+<header class="header">
+  <div class="shell top">
+    <a class="brand" href="#inicio" aria-label="La Perla San Javier, inicio"><img src="assets/logo-la-perla.webp" width="52" height="52" alt=""><span>LA PERLA<small>SAN JAVIER · PACHUCA</small></span></a>
+    <nav id="nav" aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#menu">Menú</a><a href="#nosotros">Nosotros</a><a href="#galeria">Galería</a><a href="#ubicacion">Ubicación</a></nav>
+    <div class="top-actions">
+      <a class="btn primary top-order" href="#menu" data-order>Pedir ahora</a>
+      <button class="cart-button" type="button" data-cart aria-label="Carrito, 0 productos"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8Zm4 1V6a4 4 0 0 1 8 0v3"/></svg><span id="count">0</span></button>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="contenido">
+<section id="inicio" class="hero">
+  <picture><source media="(max-width:700px)" srcset="assets/hero-mobile.webp"><img class="hero-image" src="assets/hero.webp" width="1536" height="1024" alt="" fetchpriority="high"></picture>
+  <div class="shell hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> Hamburguesas en San Javier, Pachuca</p>
+      <h1>EL ANTOJO<br>TIENE NOMBRE:<br><em>LA PERLA.</em></h1>
+      <p class="intro">Hamburguesas irresistibles, porciones generosas y todo el sabor que buscas en San Javier, Pachuca.</p>
+      <div class="actions"><a class="btn primary" href="#menu">Ver menú</a><a class="btn outline" href="#menu" data-order>Haz tu pedido</a></div>
+      <div class="hero-proof"><span><b>★</b> 4.4 en Google · Más de 750 opiniones</span><span>En el lugar y para llevar</span></div>
+    </div>
+  </div>
+</section>
+<section class="favorites paper" id="favoritos">
+  <div class="shell">
+    <div class="section-head"><div><p class="eyebrow red"><span></span> Recomendados</p><h2>Los favoritos de La Perla</h2></div><a href="#menu" class="text-link">Ver todo el menú</a></div>
+    <div id="favorites" class="product-grid"></div>
+  </div>
+</section>
+<section id="menu" class="menu paper">
+  <div class="shell">
+    <p class="eyebrow red"><span></span> Ordena por WhatsApp</p><h2>Menú digital</h2>
+    <p class="menu-source muted">Precios del <a href="https://www.instagram.com/hamburguesaslaperla/" target="_blank" rel="noopener">menú de Instagram</a>, sujetos a confirmación al pedir.</p>
+    <div class="menu-tools"><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="Buscar productos" aria-label="Buscar productos"></label><div id="filters" class="filters" aria-label="Filtrar por categoría"></div></div>
+    <p id="results" class="sr-only" role="status"></p>
+    <div id="products" class="menu-catalog"></div>
+    <noscript><p>Activa JavaScript para armar tu pedido o llama al <a href="tel:+527717196312">771 719 6312</a>.</p></noscript>
+  </div>
+</section>
+<section class="promo">
+  <div class="shell promo-inner">
+    <div><h2 id="promo-title">¿Ya se te antojó?</h2><p id="promo-text">Tu próxima hamburguesa favorita te espera en La Perla. Disfrútala en nuestra sucursal o pide para llevar.</p></div>
+    <a class="btn dark" href="#menu" data-order>Hacer mi pedido</a>
+  </div>
+</section>
+<section id="nosotros" class="about paper">
+  <div class="shell split">
+    <img class="editorial-image" src="assets/combo.webp" alt="Hamburguesa con papas fritas, imagen ilustrativa" width="768" height="512" loading="lazy">
+    <div class="about-copy"><p class="eyebrow red"><span></span> Nosotros</p><h2>Sabor que te hace volver.</h2><p>En Hamburguesas La Perla San Javier encontrarás hamburguesas, hot dogs y papas fritas para disfrutar con amigos, en familia o simplemente para consentir tu antojo.</p><p>Descubre una opción llena de sabor en Pachuca.</p><ul class="features"><li>Porciones generosas</li><li>Precios accesibles</li><li>Comida para llevar</li><li>Ubicación en San Javier</li></ul></div>
+  </div>
+</section>
+<section class="reviews">
+  <div class="shell reviews-inner">
+    <div><p class="eyebrow"><span></span> Opiniones en Google</p><h2>4.4 <small>de 5 estrellas</small></h2><div class="stars" aria-hidden="true">★★★★<span>★</span></div><p>Basada en 758 opiniones de Google.</p></div>
+    <div><h3>Lo que destacan los clientes</h3><ul class="features"><li>Sabor de las hamburguesas</li><li>Tamaño de las porciones</li><li>Papas fritas</li><li>Precios accesibles</li></ul><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps?cid=18256362128054533503">Consultar opiniones</a></div>
+  </div>
+</section>
+<section id="galeria" class="gallery paper">
+  <div class="shell"><p class="eyebrow red"><span></span> Galería</p><h2>El antojo a primera vista</h2><div id="gallery-grid" class="gallery-grid"></div><p id="illustration-note" class="muted">La galería incluye fotografías gastronómicas ilustrativas.</p></div>
+</section>
+<section id="ubicacion" class="location paper">
+  <div class="shell split">
+    <div><p class="eyebrow red"><span></span> San Javier, Pachuca</p><h2>Encuentra tu próxima hamburguesa.</h2><address><strong>Hamburguesas La Perla San Javier</strong><br>Blvd. Valle de San Javier 600, Valle de San Javier, 42086 Pachuca de Soto, Hidalgo, México.</address><p><span id="hours">Apertura indicada a las 12:00 p. m.</span></p><p><strong>Pedidos directos a partir de las 4:00 p. m.</strong><br><a data-whatsapp href="https://wa.me/527712210177" target="_blank" rel="noopener">771 221 0177 (WhatsApp)</a><br><a href="tel:+527717196312">771 719 6312 (llamada)</a></p><p>Consumo promedio de $100 a $200 MXN por persona.</p><p>Consumo en el establecimiento, comida para llevar y entrega sin contacto.</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=20.0943356%2C-98.7522062">Cómo llegar</a><a class="btn border" href="tel:+527717196312">Llamar ahora</a><a class="text-link" data-whatsapp target="_blank" rel="noopener" href="https://wa.me/527712210177">Pedir por WhatsApp</a></div></div>
+    <iframe title="Mapa interactivo de Hamburguesas La Perla San Javier" src="https://maps.google.com/maps?q=Blvd.%20Valle%20de%20San%20Javier%20600%2C%20Pachuca%2C%20Hidalgo&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="shell">
+    <div class="footer-grid"><div><a class="brand" href="#inicio" aria-label="La Perla San Javier, inicio"><img src="assets/logo-la-perla.webp" width="52" height="52" alt=""><span>LA PERLA<small>SAN JAVIER · PACHUCA</small></span></a><p>Hamburguesas La Perla San Javier</p></div><address>Blvd. Valle de San Javier 600, Valle de San Javier,<br>42086 Pachuca de Soto, Hidalgo, México.<br><a data-whatsapp href="https://wa.me/527712210177" target="_blank" rel="noopener">771 221 0177 (WhatsApp)</a><br><a href="tel:+527717196312">771 719 6312 (llamada)</a></address><nav aria-label="Enlaces rápidos"><a href="#menu">Menú</a><a href="#nosotros">Nosotros</a><a href="#galeria">Galería</a><a href="#ubicacion">Ubicación</a><a href="https://www.instagram.com/hamburguesaslaperla/" target="_blank" rel="noopener">Instagram</a></nav></div>
+    <div class="footer-base"><span>© <span id="year">2026</span> Hamburguesas La Perla San Javier. Derechos reservados.</span><span>Desarrollado por Ruta 404.</span></div>
+  </div>
+</footer>
+<a class="floating" data-whatsapp href="https://wa.me/527712210177" target="_blank" rel="noopener" aria-label="¿Se te antojó? Haz tu pedido por WhatsApp."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 12a8.8 8.8 0 0 1-13 7.7L3 21l1.3-4.6A8.8 8.8 0 1 1 20.8 12Z"/><path d="M8.5 8.1c-2 1.8 2 7.1 5.2 7.2 1.3.1 2.5-.9 2-1.6l-1.8-1.1-.9.8c-1.1-.4-2.2-1.4-2.7-2.7l.6-.8-.9-1.8c-.3-.5-1-.4-1.5 0Z"/></svg><span>¿Se te antojó? Haz tu pedido.</span></a>
+<div id="toast" class="toast" role="status"></div>
+<dialog id="cart" class="drawer" aria-labelledby="cart-title">
+  <div class="dialog-head"><h2 id="cart-title">Tu pedido</h2><button type="button" class="icon-button" data-close aria-label="Cerrar carrito">×</button></div>
+  <div id="cart-items"></div>
+  <form id="checkout">
+    <p id="subtotal" class="subtotal"></p>
+    <label>Nombre<input name="customer" autocomplete="given-name" required maxlength="80"></label>
+    <label>Modalidad<select name="mode"><option>Recoger en sucursal</option><option>Consumo en el establecimiento</option><option>Consultar entrega a domicilio</option></select></label>
+    <label>Observaciones <span class="muted">(opcional)</span><textarea name="notes" rows="3" maxlength="500"></textarea></label>
+    <p class="muted">La Perla te confirmará por WhatsApp la disponibilidad, el precio final y el tiempo de preparación o entrega.</p>
+    <button type="submit" class="btn primary">Enviar pedido por WhatsApp</button>
+  </form>
+</dialog>
+<dialog id="lightbox" class="lightbox" aria-label="Fotografía ampliada">
+  <button type="button" class="icon-button" data-close aria-label="Cerrar fotografía">×</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <div class="light-controls"><button type="button" data-slide="-1" class="btn outline">Anterior</button><button type="button" data-slide="1" class="btn outline">Siguiente</button></div>
+</dialog>
+</body>
+</html>
+
+
+
+
